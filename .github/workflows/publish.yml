@@ -6,14 +6,12 @@ on:
   workflow_dispatch:
 
 env:
-  # Path to your main library project
   PROJECT_PATH: 'src/FluentSource/FluentSource.csproj'
-  # Output directory for the NuGet package
   NUGET_OUT: './nupkg'
 
 permissions:
-  contents: read          # Required to checkout code
-  packages: write         # Required to push to GitHub Packages
+  contents: read
+  packages: write
 
 jobs:
   build-and-publish:
@@ -31,10 +29,13 @@ jobs:
       - name: Restore Dependencies
         run: dotnet restore ${{ env.PROJECT_PATH }}
 
-      - name: Build & Pack
-        # --no-restore uses the exact packages restored in the previous step
-        # The version is taken automatically from <Version> in your .csproj
-        run: dotnet pack ${{ env.PROJECT_PATH }} -c Release --no-restore --output ${{ env.NUGET_OUT }}
+      # We build first to ensure the DLL exists on disk.
+      - name: Build
+        run: dotnet build ${{ env.PROJECT_PATH }} -c Release --no-restore
+
+      # Since we just built it, we tell pack to skip the build and just package the artifacts.
+      - name: Pack
+        run: dotnet pack ${{ env.PROJECT_PATH }} -c Release --no-build --output ${{ env.NUGET_OUT }}
 
       - name: Push to GitHub Packages
         run: |
