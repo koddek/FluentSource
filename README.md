@@ -1,9 +1,8 @@
 # FluentSource
 
-![Version](https://img.shields.io/github/v/release/koddek/FluentSource?style=flat-square&label=version&color=blue)
-![Downloads](https://img.shields.io/github/downloads/koddek/FluentSource/total?style=flat-square&color=orange)
-![Build Status](https://img.shields.io/github/actions/workflow/status/koddek/FluentSource/publish.yml?style=flat-square&label=build)
-![License](https://img.shields.io/github/license/koddek/FluentSource?style=flat-square)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue?style=flat-square)](https://github.com/koddek/FluentSource/packages)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/koddek/FluentSource/publish.yml?style=flat-square&label=build)](https://github.com/koddek/FluentSource/actions)
+[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
 **FluentSource** is a high-performance, type-safe library for writing Roslyn Incremental Source Generators with a fluent, LINQ-style API. It simplifies the process of creating source generators by handling caching, error reporting, and pipeline management automatically.
 
