@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+<PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
+    <IsRoslynComponent>true</IsRoslynComponent>
+
+    <!-- Package Metadata -->
+    <PackageId>FluentSource</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Koddek</Authors>
+    <Company>Koddek</Company>
+    <Description>The ergonomic, LINQ-style API for building robust Roslyn Incremental Source Generators with strict type-safety and error handling.</Description>
+    <PackageTags>roslyn;sourcegenerator;fluent;linq;incremental;generator</PackageTags>
+    <PackageProjectUrl>https://github.com/koddek/FluentSource</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/koddek/FluentSource</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+
+    <!-- Build Settings -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <IncludeBuildOutput>true</IncludeBuildOutput>
+    <DevelopmentDependency>false</DevelopmentDependency>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+</PropertyGroup>
+
+<ItemGroup>
+    <!-- The Roslyn API -->
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.0.0" PrivateAssets="all" />
+</ItemGroup>
+
+<ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\icon.png" Pack="true" PackagePath="\"/>
+</ItemGroup>
+
+</Project>
