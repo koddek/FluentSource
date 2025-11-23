@@ -1,4 +1,4 @@
-namespace FluentSource.Tests.SimpleGenerator;
+namespace FluentSource.Tests.Simple;
 
 public class SimpleGeneratorTests
 {

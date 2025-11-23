@@ -8,12 +8,12 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="TUnit" Version="1.2.11"/>
-        <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.0.0"/>
+        <PackageReference Include="TUnit" Version="1.2.11" />
+        <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.0.0" />
     </ItemGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\..\src\FluentSource\FluentSource.csproj"/>
+        <ProjectReference Include="..\FluentSource.Demo.Generators\FluentSource.Demo.Generators.csproj" />
     </ItemGroup>
 
 </Project>

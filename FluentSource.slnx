@@ -3,6 +3,7 @@
     <Project Path="src/FluentSource/FluentSource.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/FluentSource.Demo.Generators/FluentSource.Demo.Generators.csproj" Id="8f576ed8-2c2f-4652-bda9-2c0f9d9bcfcc" />
     <Project Path="tests/FluentSource.Tests/FluentSource.Tests.csproj" />
   </Folder>
 </Solution>

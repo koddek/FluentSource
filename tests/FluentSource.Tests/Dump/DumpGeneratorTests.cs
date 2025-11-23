@@ -1,4 +1,4 @@
-namespace FluentSource.Tests.DumpGenerator;
+namespace FluentSource.Tests.Dump;
 
 public class DumpGeneratorTests
 {
